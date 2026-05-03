@@ -1,0 +1,78 @@
+what is package.json?
+// This is the configuration file for nodejs . 
+// its is kind like a project metadata associated with the projects . 
+// Its contain all information about the project like name,version,license,all depnedecies etc.
+
+
+// 4.18.2
+MAJOR.MINOR.PATCH
+// 1st part -> 4
+// 2nd part -> 18
+// 3rd part -> 2 
+
+
+3rd part (last part) --> minor fixes (optional updates)
+
+2nd part - Recommended bug fix (Security updates) 4.19.2
+
+1st part -> major / breaking update
+Must updated by user their applications/webApp
+
+
+
+ 1. PATCH (Last part  2)
+
+👉 Small fixes / minor updates
+
+Bug fixes 🐞
+Performance improvements
+No breaking change
+
+4.18.2 → 4.18.3 update ✅
+
+
+
+ 2. MINOR (Middle part → 18)
+
+👉 New features + bug fixes
+
+New functionality add hoti hai
+Backward compatible hota hai (old code nahi tootega)
+4.18.2 → 4.19.0 Recommended update ✅
+(Security fixes bhi yahin aate hain)
+
+
+
+🔴 3. MAJOR (First part → 4)
+
+👉 Breaking changes
+
+Old code break ho sakta hai ❌
+API change ho sakti hai
+Developer ko code update karna padta hai
+
+“Semantic versioning follows the format MAJOR.MINOR.PATCH.
+PATCH includes bug fixes, MINOR adds backward-compatible features, and MAJOR introduces breaking changes that may require code modifications.”
+
+“The caret (^) in package.json allows automatic updates for minor and patch versions, but prevents major version upgrades to avoid breaking changes.”
+
+for ex - ^4.18.2
+
+yeh major update nhi karega but 
+4.x.x tak update hoga <> 5.0.0>
+
+
+
+
+
+<!-- RestFull API -->
+
+-> These are some type of rules
+-> The commuication between the Server and client , there are some kind of rule and practices to perform commuincation , and these rules,standard followed by both client and server , is given by restfull api.
+
+-> Its based on Server client Architecture these both should be independentable.
+
+
+Rules : 
+- Req res and SSR,
+- Respects all http method make sure you use the correct method to update , get , delete the data .
